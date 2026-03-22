@@ -1,14 +1,19 @@
 ---
 name: ai-stock-analyst
 description: "AI-powered Chinese A-share stock analyst. Fetches real-time market data, technical indicators, valuations, and news via AkShare, then generates scored investment analysis reports. TRIGGER when: user asks about Chinese stock analysis, A-share research, stock scoring, or mentions stock codes like 600519/000001. DO NOT TRIGGER when: user asks about US stocks, crypto, or general financial concepts."
-license: Complete terms in LICENSE.txt
-compatibility: "Python 3.9+ required. Works on Windows, macOS, and Linux."
+version: 1.0.0
 metadata:
+  openclaw:
+    requires:
+      env: []
+      bins: ["python3"]
+      anyBins: ["python3", "python"]
+    emoji: "📈"
+    homepage: "https://github.com/chienchandler/ai-stock-analyst"
+    os: ["win32", "macos", "linux"]
+    install: [{"cmd": "pip install akshare", "description": "Install AkShare for market data"}]
+    tags: ["finance", "stocks", "chinese-a-shares", "investment", "analysis"]
   author: chienchandler
-  version: 1.0.0
-  homepage: "https://github.com/chienchandler/ai-stock-report"
-  emoji: "📈"
-  tags: "finance, stocks, chinese-a-shares, investment, analysis"
 ---
 
 # AI Stock Analyst - Chinese A-Share Analysis Skill
